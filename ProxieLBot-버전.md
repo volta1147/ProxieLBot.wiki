@@ -180,7 +180,7 @@
 * 2023년에 공개된 마지막 버전이다. 
 
 ### 2.0.193 (Beta 2.2 Hello Test 6)
-업로드일 : 2023년 1월 11일
+업로드일 : 2024년 1월 11일
 
 [다운로드](https://github.com/volta1147/Proxima-Voltabot/releases/tag/2.0.193)
 
@@ -190,7 +190,7 @@
 * 2024년에 업로드된 첫 버전이다. 
 
 ### 2.0.196.1 (Beta 2.2 Hello Test 8)
-업로드일 : 2023년 1월 14일
+업로드일 : 2024년 1월 14일
 
 [다운로드](https://github.com/volta1147/Proxima-Voltabot/releases/tag/2.0.196.1)
 

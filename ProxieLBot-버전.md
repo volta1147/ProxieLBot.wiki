@@ -250,7 +250,7 @@
 
 ### 이후
 * Beta 3.1
-  * 기존 버전과의 호환성을 향상하겠다고 한다. 
+  * 기존 버전과의 호환성을 향상하겠다고 한다. 알려진 내용은 이것이 끝이다. 
 
 ## 폐지된 계획
 Beta 2.6을 계획한 로드맵이 있다. [이전 로드맵 링크](https://docs.google.com/document/d/1V4WQ8LJUvoSUEYumINwUOwRgJNEDmRoG/edit?usp=drive_link) 당연히 취소되었고, 3.1에서 일부 구현될 것으로 보인다. 
